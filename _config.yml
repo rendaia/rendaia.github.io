@@ -1,0 +1,16 @@
+title: RendaIA
+description: Pay-per-use data tools for AI builders. PDF to Markdown, tables and page-cited RAG chunks.
+theme: minima
+url: https://rendaia.github.io
+lang: en
+logo: https://github.com/rendaia.png
+social:
+  name: RendaIA
+  links:
+    - https://github.com/rendaia
+    - https://apify.com/rendaia
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+exclude:
+  - README.md
