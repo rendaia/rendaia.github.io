@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Veja como montar um orçamento de bolo e brigadeiros em PDF para enviar pelo WhatsApp. Exemplo real da planilha Massa de Valor, com frete, sinal e saldo.">
+  <meta name="referrer" content="strict-origin">
+  <title>Como montar um orçamento de confeitaria em PDF | RendaIA</title>
+  <link rel="canonical" href="https://rendaia.github.io/massa-de-valor/orcamento-confeitaria-pdf/">
+  <meta property="og:title" content="Como montar um orçamento de confeitaria em PDF">
+  <meta property="og:image" content="https://rendaia.github.io/massa-de-valor/img/aba6-orcamento.jpg">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #faf5ef; color: #341d27; font: 1.05rem/1.6 system-ui, sans-serif; }
+    a { color: #722c4c; text-underline-offset: .18em; }
+    .wrap { width: min(100% - 2.5rem, 66rem); margin-inline: auto; }
+    header { border-bottom: 1px solid #e8d8cf; padding-block: 1rem; }
+    header a { font-weight: 700; }
+    main { padding-block: clamp(2rem, 7vw, 5rem); }
+    h1 { font: 700 clamp(2.2rem, 6vw, 4rem)/1.08 Georgia, serif; margin: 0 0 1rem; max-width: 17ch; }
+    h2 { line-height: 1.2; }
+    .lead { font-size: 1.2rem; max-width: 45rem; }
+    .demo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 2rem; margin-block: 2rem; }
+    figure { margin: 0; }
+    img { display: block; width: 100%; height: auto; border: 1px solid #ead9d3; border-radius: .8rem; }
+    figcaption { margin-top: .5rem; font-size: .95rem; }
+    .cta { display: inline-block; padding: .75rem 1rem; border-radius: .5rem; background: #532538; color: white; font-weight: 700; }
+    footer { border-top: 1px solid #e8d8cf; padding-block: 1.25rem; }
+    @media (max-width: 720px) { .demo { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><a href="../">Massa de Valor</a></div></header>
+  <main class="wrap">
+    <h1>Como montar um orçamento de confeitaria em PDF</h1>
+    <p class="lead">Quando alguém pede um bolo pelo WhatsApp, envie uma proposta com os itens, a data de entrega e o valor do sinal. Assim a cliente sabe o que está incluído antes de confirmar.</p>
+    <div class="demo">
+      <div>
+        <h2>O que colocar no orçamento</h2>
+        <ol>
+          <li>Descreva produtos, quantidades e sabores e confirme a data, a retirada ou a entrega.</li>
+          <li>Mostre o subtotal, o frete e eventual desconto. Informe a validade da proposta.</li>
+          <li>Combine o valor do sinal e informe quanto fica para pagar na entrega.</li>
+          <li>Exporte a página do orçamento em PDF e confira os valores antes de enviar.</li>
+        </ol>
+        <h2>Exemplo com bolo e brigadeiros</h2>
+        <p>No exemplo da planilha, o bolo sai por R$ 166,03 e o cento de brigadeiros por R$ 226,71. Com R$ 15,00 de frete, o pedido fica em <strong>R$ 407,74</strong>. Se o sinal combinado for de 50%, ficam R$ 203,87 para confirmar e R$ 203,87 na entrega.</p>
+        <p>Este é um pedido fictício. A folha para a cliente mostra a proposta, enquanto a ficha de custos fica na planilha de trabalho.</p>
+        <a class="cta" id="ver-planilha" href="../?utm_source=rendaia_site&amp;utm_medium=organic&amp;utm_campaign=guia_orcamento">Conheça a planilha Massa de Valor</a>
+      </div>
+      <figure>
+        <img src="../img/aba6-orcamento.jpg" width="777" height="884" alt="Aba de orçamento com bolo e brigadeiros, frete de 15 reais, total de 407 reais e 74 centavos e sinal de 203 reais e 87 centavos.">
+        <figcaption>Captura real da versão demonstrativa da Massa de Valor, com dados fictícios.</figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer><div class="wrap">RendaIA · Massa de Valor</div></footer>
+  <script>
+    const link = document.getElementById("ver-planilha");
+    const target = new URL(link.href);
+    const incoming = new URLSearchParams(location.search);
+    for (const key of ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "src", "sck"]) {
+      const value = incoming.get(key);
+      if (value && /^[a-z0-9_-]{1,80}$/i.test(value)) target.searchParams.set(key, value);
+    }
+    link.href = target.href;
+  </script>
+</body>
+</html>
