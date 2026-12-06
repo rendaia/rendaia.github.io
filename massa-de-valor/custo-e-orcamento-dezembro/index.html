@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Como fechar o orçamento de 40 doces para uma encomenda | Massa de Valor</title>
+  <meta name="description" content="Faça a conta de uma encomenda de 40 doces. Considere rendimento, embalagem, mão de obra, taxa e sinal.">
+  <link rel="canonical" href="https://rendaia.github.io/massa-de-valor/custo-e-orcamento-dezembro/">
+  <style>
+    body { margin: 0; background: #f7f0e8; color: #2b2128; font: 1.05rem/1.6 system-ui, sans-serif; }
+    article { max-width: 44rem; padding: 2.5rem 1.25rem; margin: auto; }
+    h1, h2, a { color: #5c2a3e; }
+    h1 { line-height: 1.12; font-size: clamp(2rem, 5vw, 3rem); }
+    table { width: 100%; border-collapse: collapse; background: #fffdf9; }
+    th, td { border-bottom: 1px solid #e6d9de; padding: .45rem .7rem; text-align: left; }
+    td:last-child, th:last-child { text-align: right; }
+    aside { border-left: .25rem solid #5c2a3e; padding: .15rem 1rem; background: #fffdf9; }
+  </style>
+</head>
+<body>
+  <article>
+    <header>
+      <p>Massa de Valor · RendaIA</p>
+      <h1>Como fechar o orçamento de 40 doces para uma encomenda</h1>
+      <p>Uma cliente pediu 40 doces para retirar no sábado. Antes de confirmar o preço, faça a conta do lote inteiro e deixe o sinal e o saldo por escrito. Os números abaixo são ilustrativos. Substitua pelos custos e taxas da sua operação.</p>
+    </header>
+    <h2>1. Some o que custa produzir o lote</h2>
+    <table>
+      <thead><tr><th scope="col">Custo do lote</th><th scope="col">Valor</th></tr></thead>
+      <tbody>
+        <tr><td>Ingredientes usados</td><td>R$ 40,00</td></tr>
+        <tr><td>Forminhas e caixas</td><td>R$ 12,00</td></tr>
+        <tr><td>Mão de obra</td><td>R$ 28,00</td></tr>
+        <tr><td>Gás, energia e outros custos rateados</td><td>R$ 10,00</td></tr>
+        <tr><th scope="row">Total</th><td>R$ 90,00</td></tr>
+      </tbody>
+    </table>
+    <p>Se 40 unidades ficarem em condição de entrega, o custo é R$ 90 ÷ 40 = <strong>R$ 2,25 por doce</strong>. Se apenas 36 ficarem vendáveis, o custo sobe para <strong>R$ 2,50 por doce</strong>. Nesse caso, recalcule o lote extra necessário antes de aceitar o pedido de 40.</p>
+    <h2>2. Considere a taxa sobre o preço de venda</h2>
+    <p>Com uma taxa hipotética de 5% e uma margem-alvo de 25% sobre a venda, o preço do lote é <strong>R$ 90 ÷ (1 − 0,05 − 0,25) = R$ 128,57</strong>, arredondado aos centavos. Para apresentar um preço por unidade de R$ 3,22, o orçamento de 40 unidades fica em <strong>R$ 128,80</strong>. Se houver taxa fixa no pedido, inclua esse valor no custo antes da divisão. Confira os termos do seu meio de pagamento e inclua outros custos aplicáveis antes de prometer o valor.</p>
+    <h2>3. Envie um orçamento que a cliente consegue confirmar</h2>
+    <aside aria-label="Exemplo de mensagem para a cliente">
+      <p>40 doces a R$ 3,22, total de R$ 128,80. Retirada no sábado, em horário combinado. Sinal de R$ 64,40 para reservar a data e saldo de R$ 64,40 na retirada. Orçamento válido até a data combinada.</p>
+    </aside>
+    <p>Para entrega, escreva o valor do frete e o total final antes de calcular o sinal. Guarde o aceite e desconte o sinal do total para evitar divergências no dia da entrega.</p>
+    <p>A RendaIA produz a planilha comercial Massa de Valor. Se você faz esse cálculo com frequência, veja como o orçamento fica no arquivo antes de decidir.</p>
+    <p><a id="demonstracao" href="../orcamento-confeitaria-pdf/?utm_source=guia_orcamento&amp;utm_medium=editorial&amp;utm_campaign=sair_do_zero_b">Ver a demonstração de orçamento da Massa de Valor</a></p>
+  </article>
+  <script>
+    const origin = new URLSearchParams(location.search).get("utm_source");
+    if (["confeitaria_online", "pinterest"].includes(origin)) {
+      const demo = document.getElementById("demonstracao");
+      const target = new URL(demo.href);
+      target.searchParams.set("utm_source", origin);
+      demo.href = target.href;
+    }
+  </script>
+</body>
+</html>
