@@ -48,7 +48,7 @@
   </article>
   <script>
     const origin = new URLSearchParams(location.search).get("utm_source");
-    if (["confeitaria_online", "pinterest"].includes(origin)) {
+    if (["confeitaria_online", "pinterest", "github_org"].includes(origin)) {
       const demo = document.getElementById("demonstracao");
       const target = new URL(demo.href);
       target.searchParams.set("utm_source", origin);
