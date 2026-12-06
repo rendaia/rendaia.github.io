@@ -8,7 +8,7 @@ permalink: /diario-oficial-pdf-rag/
 
 Leis, medidas provisórias, portarias e edições do Diário Oficial são publicadas em PDF. Para usá-las em busca semântica ou num assistente de IA, é preciso texto limpo, tabelas estruturadas e, principalmente, **a página de origem de cada trecho**, para que a resposta possa ser conferida.
 
-Este tutorial usa o Actor [PDF to Markdown, Tables & RAG Chunks Extractor](https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=rendaia-site&utm_medium=site), que roda na Apify. Aviso: a ferramenta é da RendaIA, que também publica este texto. O texto foi preparado com auxílio de IA, e todos os resultados mostrados vêm de execuções reais.
+Este tutorial usa o Actor [EvidentPage PDF](https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=rendaia-site&utm_medium=site), que roda na Apify. Aviso: a ferramenta é da Norte Nítido, que também publica este texto. O texto foi preparado com auxílio de IA, e todos os resultados mostrados vêm de execuções reais.
 
 > Atos oficiais (leis, decretos, regulamentos e demais atos oficiais) não são protegidos por direito autoral no Brasil, conforme a Lei 9.610/98, art. 8º, IV.
 
@@ -64,4 +64,4 @@ Exemplos completos: https://github.com/rendaia/pdf-rag-extractor-examples
 
 ## Experimente
 
-**[Use o PDF to Markdown, Tables & RAG Chunks Extractor na Apify](https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=rendaia-site&utm_medium=cta&utm_campaign=diario-oficial-pdf-rag)**. Informe a URL de um PDF público e receba Markdown, tabelas e trechos com página. US$ 0,0015 por documento + US$ 0,0002 por página; documentos com falha ou escaneados não são cobrados. Código: [exemplos de integração](https://github.com/rendaia/pdf-rag-extractor-examples).
+**[Use o EvidentPage PDF na Apify](https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=rendaia-site&utm_medium=cta&utm_campaign=diario-oficial-pdf-rag)**. Informe a URL de um PDF público e receba Markdown, tabelas e trechos com página. US$ 0,0015 por documento + US$ 0,0002 por página; documentos com falha ou escaneados não são cobrados. Código: [exemplos de integração](https://github.com/rendaia/pdf-rag-extractor-examples).

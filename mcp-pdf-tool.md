@@ -53,4 +53,4 @@ Dummy PDF file
 
 ## Try it
 
-**[Run the PDF to Markdown, Tables & RAG Chunks Extractor on Apify](https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=rendaia-site&utm_medium=cta&utm_campaign=mcp-pdf-tool)**. Paste a public PDF URL and get Markdown, tables and page-cited chunks. US$ 0.0015 per document + US$ 0.0002 per page; failed or scanned documents cost nothing. Code: [integration examples](https://github.com/rendaia/pdf-rag-extractor-examples).
+**[Run the EvidentPage PDF on Apify](https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=rendaia-site&utm_medium=cta&utm_campaign=mcp-pdf-tool)**. Paste a public PDF URL and get Markdown, tables and page-cited chunks. US$ 0.0015 per document + US$ 0.0002 per page; failed or scanned documents cost nothing. Code: [integration examples](https://github.com/rendaia/pdf-rag-extractor-examples).

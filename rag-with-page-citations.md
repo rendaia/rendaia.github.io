@@ -12,7 +12,7 @@ This post turns a public PDF into page-tagged chunks and answers a question with
 
 ## 1. Extract page-tagged chunks
 
-The extraction runs on Apify with the [PDF to Markdown, Tables & RAG Chunks Extractor](https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=rendaia-site&utm_medium=site). Disclosure: I built it.
+The extraction runs on Apify with the [EvidentPage PDF](https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=rendaia-site&utm_medium=site). Disclosure: I built it.
 
 ```python
 from apify_client import ApifyClient
@@ -65,4 +65,4 @@ Each table also comes as `headers` and `rows` arrays, together with its page num
 
 ## Try it
 
-**[Run the PDF to Markdown, Tables & RAG Chunks Extractor on Apify](https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=rendaia-site&utm_medium=cta&utm_campaign=rag-with-page-citations)**. Paste a public PDF URL and get Markdown, tables and page-cited chunks. US$ 0.0015 per document + US$ 0.0002 per page; failed or scanned documents cost nothing. Code: [integration examples](https://github.com/rendaia/pdf-rag-extractor-examples).
+**[Run the EvidentPage PDF on Apify](https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=rendaia-site&utm_medium=cta&utm_campaign=rag-with-page-citations)**. Paste a public PDF URL and get Markdown, tables and page-cited chunks. US$ 0.0015 per document + US$ 0.0002 per page; failed or scanned documents cost nothing. Code: [integration examples](https://github.com/rendaia/pdf-rag-extractor-examples).

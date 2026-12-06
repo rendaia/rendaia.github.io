@@ -1,12 +1,14 @@
 ---
 layout: default
-title: RendaIA — data tools for AI builders
-description: "RendaIA builds pay-per-use data tools for AI builders. PDF to Markdown, tables as JSON and page-cited RAG chunks, through the Apify API, MCP and n8n."
+title: Norte Nítido — data tools for AI builders
+description: "Norte Nítido builds pay-per-use data tools for AI builders. PDF to Markdown, tables as JSON and page-cited RAG chunks, through the Apify API, MCP and n8n."
 ---
 
-RendaIA builds small, pay-per-use data tools for people building AI applications and automations.
+Norte Nítido makes tools for document workflows and small businesses.
 
-## PDF to Markdown, Tables & RAG Chunks Extractor
+![Norte Nítido](/identidade/norte-nitido-social.png)
+
+## EvidentPage PDF
 
 Public PDF URLs in; Markdown, tables as JSON and chunks tagged with their source page out. Call it from the Apify API, Python, JavaScript, an MCP client (Claude, Cursor) or n8n.
 
@@ -21,4 +23,8 @@ Public PDF URLs in; Markdown, tables as JSON and chunks tagged with their source
 - [Give your AI assistant a PDF tool with tables and page citations (MCP)](mcp-pdf-tool/)
 - [Como transformar PDFs do Diário Oficial em Markdown, tabelas e trechos para RAG](diario-oficial-pdf-rag/) (português)
 
-<small>Content prepared with AI assistance by RendaIA; every output shown comes from real runs.</small>
+<small>Content prepared with AI assistance by Norte Nítido; every output shown comes from real runs.</small>
+
+## Forno em Conta
+
+Calcule custos e prepare orçamentos em PDF para bolos e doces por encomenda. [Veja a planilha e um orçamento de exemplo](/massa-de-valor/).
